@@ -1,0 +1,375 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "question": "What is the course code and credits for Machine Learning Algorithms in Semester V?",
+    "expected": "ADS01301, 3 credits",
+    "expected_page": 9,
+    "required_keyword_groups": [
+      [
+        "ads01301"
+      ],
+      [
+        "03",
+        "3 credit",
+        "3 credits"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "In which semester is Deep Learning taught and what is its course code?",
+    "expected": "Semester VI, ADS01351",
+    "expected_page": 53,
+    "required_keyword_groups": [
+      [
+        "ads01351"
+      ],
+      [
+        "vi",
+        "6",
+        "six"
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "What are the prerequisites for Database Management Systems?",
+    "expected": "Data Structures and Algorithms, basic Mathematics",
+    "expected_page": 14,
+    "required_keyword_groups": [
+      [
+        "data structures"
+      ],
+      [
+        "mathematics",
+        "maths"
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "How many CIE and SEE marks does Machine Learning Algorithms carry?",
+    "expected": "CIE 40, SEE 60",
+    "expected_page": 9,
+    "required_keyword_groups": [
+      [
+        "40"
+      ],
+      [
+        "60"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "What is the prerequisite for Natural Language Processing (PEC-II)?",
+    "expected": "Python Programming",
+    "expected_page": 33,
+    "required_keyword_groups": [
+      [
+        "python"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "Which university is Modern College of Engineering affiliated to?",
+    "expected": "Savitribai Phule Pune University",
+    "expected_page": 1,
+    "required_keyword_groups": [
+      [
+        "savitribai phule pune"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "What accreditation grade is shown on the cover page?",
+    "expected": "NAAC A++",
+    "expected_page": 1,
+    "required_keyword_groups": [
+      [
+        "a++"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "What is the course code for MLOps and in which semester is it?",
+    "expected": "ADS01353, Semester VI",
+    "expected_page": 62,
+    "required_keyword_groups": [
+      [
+        "ads01353"
+      ],
+      [
+        "vi",
+        "6"
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "question": "How many lecture hours per week and credits does Quantum Computing have?",
+    "expected": "3 hrs/week, 3 credits",
+    "expected_page": 68,
+    "required_keyword_groups": [
+      [
+        "03",
+        "3"
+      ],
+      [
+        "credit"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "question": "What examination scheme does Full Stack Development follow and for how many marks?",
+    "expected": "Term Work (TW), 50 marks",
+    "expected_page": 92,
+    "required_keyword_groups": [
+      [
+        "term work",
+        "tw"
+      ],
+      [
+        "50"
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "difficulty": "hard",
+    "question": "Compare the examination schemes of Computer Vision (PEC-I) and Deep Learning: which has CIE and what are the marks?",
+    "expected": "Computer Vision SEE 50 only; Deep Learning CIE 40 + SEE 60",
+    "expected_page": 21,
+    "required_keyword_groups": [
+      [
+        "50"
+      ],
+      [
+        "40"
+      ],
+      [
+        "60"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "difficulty": "hard",
+    "question": "A student has done Python, Data Structures and Machine Learning. Which Semester V PEC-I course lists exactly these as prerequisites, and what is its code?",
+    "expected": "Computer Vision, ADS10301A",
+    "expected_page": 21,
+    "required_keyword_groups": [
+      [
+        "computer vision"
+      ],
+      [
+        "ads10301a"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "difficulty": "hard",
+    "question": "Which Semester VI course requires Python Programming, Machine Learning and Statistics together, and what are its credits?",
+    "expected": "MLOps ADS01353, 2 credits",
+    "expected_page": 62,
+    "required_keyword_groups": [
+      [
+        "mlops"
+      ],
+      [
+        "02",
+        "2 credit",
+        "2 credits"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "difficulty": "hard",
+    "question": "What are the prerequisites of Industrial Internet of Things, and how is it assessed?",
+    "expected": "Digital Electronics and Logic Design, Embedded Systems, Principles of IoT; Term Work 25 marks",
+    "expected_page": 88,
+    "required_keyword_groups": [
+      [
+        "embedded"
+      ],
+      [
+        "principles of iot"
+      ],
+      [
+        "25"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "difficulty": "hard",
+    "question": "Data Engineering (PEC-I) covers Hadoop and Spark. What course outcome mentions HDFS, YARN and MapReduce, in which unit?",
+    "expected": "CO301C.1, Unit I",
+    "expected_page": 29,
+    "required_keyword_groups": [
+      [
+        "hdfs"
+      ],
+      [
+        "yarn"
+      ],
+      [
+        "mapreduce"
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "difficulty": "hard",
+    "question": "Which two Semester V core courses carry 2 credits with CIE 20 and SEE 30, and what are their codes?",
+    "expected": "DBMS ADS01302 and Software Engineering ADS01303",
+    "expected_page": 14,
+    "required_keyword_groups": [
+      [
+        "ads01302"
+      ],
+      [
+        "ads01303"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "difficulty": "hard",
+    "question": "Reinforcement Learning is a PEC-IV course. List its three prerequisites.",
+    "expected": "Python Programming II, Fundamentals of Artificial Intelligence, Machine Learning",
+    "expected_page": 76,
+    "required_keyword_groups": [
+      [
+        "python programming"
+      ],
+      [
+        "artificial intelligence"
+      ],
+      [
+        "machine learning"
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "difficulty": "hard",
+    "question": "What does CO351.1 of Deep Learning say students will be able to do, and in which unit?",
+    "expected": "Use neuron models and suitable activation functions for developing neural systems, Unit I",
+    "expected_page": 53,
+    "required_keyword_groups": [
+      [
+        "neuron"
+      ],
+      [
+        "activation"
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "difficulty": "hard",
+    "question": "Cloud Computing and Virtualization: what are its prerequisites and SEE marks?",
+    "expected": "Data Structures and Algorithm, Computer Networks and Security; SEE 50",
+    "expected_page": 84,
+    "required_keyword_groups": [
+      [
+        "computer networks"
+      ],
+      [
+        "50"
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "difficulty": "hard",
+    "question": "Which open elective in Semester V needs Entrepreneurship Development as prerequisite, and how is it assessed?",
+    "expected": "Intellectual Property Rights OEL11301A, Term Work 50",
+    "expected_page": 48,
+    "required_keyword_groups": [
+      [
+        "intellectual property"
+      ],
+      [
+        "50"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "difficulty": "not_in_document",
+    "question": "What is the annual tuition fee for Third Year B.Tech AI and Data Science at this college?",
+    "expected": "NOT_IN_DOCUMENT",
+    "expected_page": null,
+    "required_keyword_groups": [
+      [
+        "not_in_document"
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "difficulty": "not_in_document",
+    "question": "Who is the Head of Department of Artificial Intelligence and Data Science?",
+    "expected": "NOT_IN_DOCUMENT",
+    "expected_page": null,
+    "required_keyword_groups": [
+      [
+        "not_in_document"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "difficulty": "not_in_document",
+    "question": "What was the highest placement package offered to the 2025 batch?",
+    "expected": "NOT_IN_DOCUMENT",
+    "expected_page": null,
+    "required_keyword_groups": [
+      [
+        "not_in_document"
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "difficulty": "not_in_document",
+    "question": "What are the hostel fees and mess charges per semester?",
+    "expected": "NOT_IN_DOCUMENT",
+    "expected_page": null,
+    "required_keyword_groups": [
+      [
+        "not_in_document"
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "difficulty": "not_in_document",
+    "question": "On what date does the Semester V end examination start?",
+    "expected": "NOT_IN_DOCUMENT",
+    "expected_page": null,
+    "required_keyword_groups": [
+      [
+        "not_in_document"
+      ]
+    ]
+  }
+]
